@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      property="og:title"
+      content="Bhavesh Shekhda | Senior Android Developer"
+    />
+    <meta
+      property="og:description"
+      content="8+ years experience in Android & MERN stack development."
+    />
+
+    <title>
+      Bhavesh Shekhda | Senior Android Developer | Full Stack (MERN)
+    </title>
+
+    <meta
+      name="description"
+      content="Bhavesh Shekhda – Senior Android Developer and Full Stack (MERN) Engineer with 8+ years of experience."
+    />
+    <meta
+      name="keywords"
+      content="Android Developer, Kotlin, Java, MERN Stack, Surat"
+    />
+    <meta name="author" content="Bhavesh Shekhda" />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        margin: 0;
+        background: #f4f6f8;
+        color: #333;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 30px auto;
+        background: #fff;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        color: #fff;
+        padding: 30px;
+      }
+
+      .header h1 {
+        margin: 0;
+        font-size: 32px;
+      }
+      .header h2 {
+        margin-top: 5px;
+        font-size: 16px;
+        font-weight: 400;
+        opacity: 0.9;
+      }
+
+      .contact {
+        margin-top: 15px;
+        font-size: 14px;
+      }
+
+      .contact i {
+        margin-right: 6px;
+        color: #4dd0e1;
+      }
+
+      /* PDF BUTTON */
+      .pdf-btn {
+        margin-top: 15px;
+      }
+
+      .pdf-btn button {
+        background: #4dd0e1;
+        color: #003344;
+        border: none;
+        padding: 8px 14px;
+        border-radius: 6px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .content {
+        display: grid;
+        grid-template-columns: 35% 65%;
+      }
+
+      .left {
+        background: #f9fafb;
+        padding: 25px;
+      }
+
+      .right {
+        padding: 25px;
+      }
+
+      .section {
+        margin-bottom: 25px;
+        page-break-inside: avoid;
+      }
+
+      .section h3 {
+        margin-bottom: 12px;
+        color: #2c5364;
+        font-size: 18px;
+        border-bottom: 2px solid #2c5364;
+        display: inline-block;
+        padding-bottom: 4px;
+      }
+
+      ul {
+        padding-left: 18px;
+      }
+      ul li {
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+
+      .job-title {
+        font-weight: 600;
+        font-size: 15px;
+      }
+      .company {
+        font-size: 13px;
+        color: #555;
+        margin-bottom: 6px;
+      }
+
+      .footer {
+        text-align: center;
+        font-size: 12px;
+        padding: 12px;
+        color: #777;
+      }
+
+      @media (max-width: 768px) {
+        .content {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ===== PRINT / PDF STYLES ===== */
+      @media print {
+        body {
+          background: #fff;
+        }
+        .container {
+          box-shadow: none;
+          margin: 0;
+          border-radius: 0;
+        }
+
+        .pdf-btn {
+          display: none;
+        }
+
+        .header,
+        .left {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+
+        ul,
+        li,
+        .section {
+          page-break-inside: avoid;
+        }
+      }
+
+      @page {
+        size: A4;
+        margin: 12mm;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- HEADER -->
+      <div class="header">
+        <h1>Bhavesh Shekhda</h1>
+        <h2>Senior Android Developer | Full Stack (MERN)</h2>
+
+        <div class="contact">
+          <p>
+            <i class="fa-solid fa-phone"></i> +91 81410 81404 |
+            <i class="fa-solid fa-envelope"></i> bhaveshshekhda05@gmail.com |
+            <i class="fa-solid fa-location-dot"></i> Surat, Gujarat, India
+          </p>
+        </div>
+
+        <!-- PDF BUTTON -->
+        <div class="pdf-btn">
+          <button onclick="window.print()">
+            <i class="fa-solid fa-file-pdf"></i> Download PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <div class="content">
+        <!-- LEFT -->
+        <div class="left">
+          <!-- (unchanged content) -->
+          <!-- your left column content remains exactly same -->
+          <div class="section">
+            <h3><i class="fa-solid fa-user"></i> Professional Summary</h3>
+            <p style="font-size: 14px">
+              Senior Android Developer and Full Stack (MERN) Engineer with 8+
+              years of experience in designing, developing, and maintaining
+              scalable mobile and web applications. Expert in Kotlin, Java,
+              Android architecture (MVVM/MVC), REST APIs, authentication
+              systems, and MERN stack. Proven technical lead with strong
+              mentoring skills and experience managing live Play Store
+              applications.
+            </p>
+          </div>
+
+          <div class="section">
+            <h3><i class="fa-solid fa-star"></i> Core Strengths</h3>
+            <ul>
+              <li>
+                <b>Technical Proficiency:</b> Android, Kotlin, Java, REST APIs,
+                Firebase, MERN Stack
+              </li>
+              <li>
+                <b>Critical Thinking:</b> Performance optimization, UI/UX
+                enhancements
+              </li>
+              <li><b>Leadership:</b> Mentoring developers and leading teams</li>
+              <li>
+                <b>Adaptability:</b> Quick learner, independent & team
+                contributor
+              </li>
+            </ul>
+          </div>
+
+          <div class="section">
+            <h3><i class="fa-solid fa-code"></i> Technical Skills</h3>
+
+            <p>
+              <b>Android:</b> Kotlin, Java, MVVM, MVC, Retrofit, Moshi,
+              Coroutines, Hilt, Dagger, RxJava, Data Binding, ViewModel
+            </p>
+
+            <p>
+              <b>Web & Backend:</b> React.js, Node.js, Express.js, JavaScript,
+              HTML5, CSS3
+            </p>
+
+            <p><b>Database:</b> MongoDB, MySQL, SQLite, Room</p>
+
+            <p>
+              <b>Tools & Services:</b> Git, GitHub, Postman, Firebase,
+              Crashlytics, Google Maps API
+            </p>
+
+            <p>
+              <b>Other:</b> REST APIs, JWT Authentication, Payment Gateway
+              Integration
+            </p>
+          </div>
+
+          <div class="section">
+            <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+            <ul>
+              <li><b>MCA</b> – Ahmedabad University (2015)</li>
+              <li><b>BCA</b> – Gujarat University (2013)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+          <div class="section">
+            <h3>
+              <i class="fa-solid fa-briefcase"></i> Professional Experience
+            </h3>
+
+            <div>
+              <p class="job-title">Micro App Solutions — Surat, India</p>
+              <p class="company">
+                <b>Senior Android Developer</b> → <b>Technical Lead</b> | Jan
+                2018 – Dec 2025
+              </p>
+
+              <!-- <p class="company">
+                Senior Android Developer → Technical Lead | Jan 2018 – Dec 2025
+              </p> -->
+
+              <ul>
+                <li>
+                  Joined as Senior Android Developer and promoted to Technical
+                  Lead based on performance
+                </li>
+                <li>
+                  Led Android and MERN stack development teams for multiple
+                  production applications
+                </li>
+                <li>
+                  Designed and developed scalable REST APIs and authentication
+                  systems
+                </li>
+                <li>
+                  Built, deployed, and maintained live Play Store applications
+                </li>
+                <li>
+                  Integrated payment gateways including Paytm, PayPal, and
+                  Stripe
+                </li>
+                <li>
+                  Improved application performance, reducing customer complaints
+                  by 10%
+                </li>
+                <li>
+                  Mentored junior developers, conducted code reviews, and
+                  enforced best practices
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <p class="job-title">Android Developer – Vue Solution</p>
+              <p class="company">Apr 2015 – Dec 2017</p>
+              <ul>
+                <li>Developed 5+ Android applications with API integrations</li>
+                <li>Implemented multithreading and EventBus</li>
+              </ul>
+            </div>
+
+            <div>
+              <p class="job-title">Android Trainee – APPs wWHERE Software</p>
+              <p class="company">Sep 2014 – Mar 2015</p>
+              <ul>
+                <li>Worked on location-based Android applications</li>
+                <li>Used XMPP, MySQL, and web services</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3><i class="fa-solid fa-diagram-project"></i> Key Projects</h3>
+            <ul>
+              <li>Child1st – Parent / Teacher / Admin App</li>
+              <li>Kamani HRMS – HR Management System</li>
+              <li>Kamani Foods – Sales & Inventory App</li>
+              <li>Khabarchhe – News Application</li>
+              <li>GreatVenueDeals – Venue Booking Platform</li>
+              <li>wWhere – Location-based Tracking App</li>
+              <li>Clap To Find Phone – Utility Android App</li>
+              <li>Easy PDF Converter – File Conversion Tool</li>
+              <li>Resume Builder – Resume Creation App</li>
+              <li>RTO Vehicle Info – Vehicle Information App</li>
+              <li>Voice Typing App – Speech to Text Utility</li>
+              <li>Signature Creator – Digital Signature App</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        © 2025 Bhavesh Shekhda | Senior Android Developer
+      </div>
+    </div>
+  </body>
+</html>
